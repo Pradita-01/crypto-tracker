@@ -1,0 +1,1 @@
+This project demonstrates GitHub operations. with git commands
